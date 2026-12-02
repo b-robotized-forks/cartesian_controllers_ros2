@@ -14,7 +14,6 @@ set(DEPENDENCIES
   generate_parameter_library
   geometry_msgs
   hardware_interface
-  joint_trajectory_controller
   dynamics_interface
   pluginlib
   rclcpp
